@@ -1,0 +1,552 @@
+        body{
+            font-family: serif;
+        }
+
+        .navbar-col
+        {
+            border-bottom: 1px solid black;
+            /* position: sticky;
+            top: 0; */
+           
+        }    
+        .navbar-nav {
+            font-family: serif;
+            
+        }
+
+        .navbar-nav>li {
+            padding: px;
+
+        }
+
+        .navbar-nav>li>a {
+            color: rgb(0, 0, 0);
+            font-size: 20px;
+        }
+
+        .navbar-nav>li>a::after {
+            content: "";
+            height: 3px;
+            background-color: red;
+            display: flex;
+            width: 0;
+            transition: all 0.2s ease-in-out;
+            margin: auto;
+        }
+
+        .navbar-nav>li>a:hover {
+            color: red;
+        }
+
+        .navbar-nav>li>a:hover::after {
+            width: 100%;
+
+        }
+
+        @media(max-width:768px){
+           .navbar-nav>li>a::after {
+            content: "";
+            margin: 0;
+            background-color: red;
+            
+        }
+        }
+
+        @media(max-width:995px) {
+            .navbar-nav>li>a:hover::after {
+                width: 15%;
+
+            }
+        }
+
+        .navbar-brand {
+            font-family: forte;
+            font-size: 30px;
+        }
+
+        .nav-item img {
+            height: 2.5rem;
+            width: 2.5rem;
+            border-radius: 50%;
+        }
+
+        .profile {
+            background-image: url(ankul.jpg);
+            background-size: cover;
+            height: 12rem;
+            border-bottom-left-radius: 20%;
+            border-bottom-right-radius: 20%;
+
+        }
+
+        .btn-close {
+            right: 20px;
+            top: 25px;
+        }
+
+        .userphoto {
+            top: 23.5%;
+            left: 34.5%;
+            border: 6px solid white;
+        }
+
+        .username {
+
+            margin-top: 17%;
+            margin-left: 28%;
+            font-weight: bold;
+        }
+
+        .userdetails {
+            width: 90%;
+            padding: 10px;
+            margin: 10px auto;
+            /* background-color: aqua; */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border-radius: 20px;
+            box-shadow: 0px 0px 5px black;
+        }
+
+        .details {
+            width: 100%;
+            height: 40px;
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 6px;
+            padding: 5px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 2px black;
+            transition: background-color 0.3s, tranform 0.3s all ease-in-out;
+
+        }
+
+        .details:hover {
+            background-color: rgb(255, 248, 153);
+            transform: scale(1.03);
+        }
+        .footerlink>a
+        {
+            text-decoration: none;
+            color: black;
+        }
+        .topbar
+        {
+            width: 80%;
+           
+        }
+        @media(max-width:320px)
+        {
+          .navbar-brand
+          {
+            font-size: 20px;
+            margin-top: 8px;
+          }  
+        }
+        .gototop
+        {
+            position: fixed;
+            right: 30px;
+            bottom: 50px;
+            width: 50px;
+            height: 50px;
+            background-color: green;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: black;
+            text-decoration: none;
+            z-index: 9999;
+            font-size: 30px;
+            font-weight: bold;
+            /* transition: all 0.3s ease-in-out; */
+        }
+        .gototop:hover
+        {
+            /* box-shadow: 0px 0px 30px gold; */
+            color: white;
+        }
+
+        /* nav end  */
+
+       .welcome
+       {
+        width: 100%;
+        height: 450px;
+       }
+       .welcomephoto
+       {
+        position: relative;
+        top: -85%;
+        margin-left: 30px;
+        color: white;
+        animation: ankul 0.5s linear;
+       }
+       .slider
+       {
+        width: 100%;
+        /* background-color: aqua; */
+        white-space: nowrap;
+        overflow-x: auto;
+        overflow-y: hidden;
+        animation: ankul1 linear;
+        animation-timeline: view();
+        animation-range: entry 0% cover 45%;
+       }
+       .slider::-webkit-scrollbar
+       {
+         height: 5px; 
+        }
+        .slider::-webkit-scrollbar-track
+        {
+            background-color: rgb(217, 217, 217);
+        }
+        .slider::-webkit-scrollbar-thumb
+        {
+            background-color: rgb(163, 60, 247);
+            border-radius: 10px;
+       }
+
+       .slide
+       {
+        height: 500px;
+        width: 400px;
+        background-color: rgba(255, 255, 255, 0.2);
+        box-shadow: 0px 0px 5px white;
+        display: inline-block;
+        border-radius: 5px;
+        margin: 10px;
+       }
+      
+      .bcgrow
+      {
+        background: linear-gradient(135deg,rgb(236, 114, 249),rgb(246, 142, 74));
+      }
+      .listslider
+      {
+        background: rgba(255, 255, 255, 0.2);
+        white-space: nowrap;
+        overflow-x: auto;
+        overflow-y: hidden;
+        animation: ankul1 linear;
+        animation-timeline: view();
+        animation-range: entry 0% cover 45%;
+      }
+      @keyframes ankul1{
+        from{
+            opacity: 0;
+            transform: translateX(-100px);
+        }
+        to{
+            opacity: 1;
+            transform: translateX(0px);
+        }
+      }
+      .listslide
+      {
+        text-align: center;
+        height: 50px;
+        width: 250px;
+        display: inline-block;
+        margin: 10px;
+        background: rgba(255, 255, 255, 0.2);
+      }
+      .resume-example{
+        animation: ankul1 linear;
+        animation-timeline: view();
+        animation-range: entry 0% cover 45%;
+      }
+      .listslider::-webkit-scrollbar
+       {
+         height: 5px; 
+        }
+        .listslider::-webkit-scrollbar-track
+        {
+            background-color: rgb(217, 217, 217);
+        }
+        .listslider::-webkit-scrollbar-thumb
+        {
+            background-color: rgb(163, 60, 247);
+            border-radius: 10px;
+       }
+     
+      .listslide>a
+      {
+        text-decoration: none;
+        color: transparent;
+        font-size: 25px;
+        font-weight: bold;
+        margin-top: 20px;
+        background: linear-gradient(135deg,rgb(252, 97, 247),rgb(244, 98, 139),orange);
+        background-clip: text;
+        
+      }
+     
+      .resume-type-slide
+      {
+        height: 350px;
+        width: 300px;
+        background: rgba(255, 255, 255, 0.15);
+        margin: 10px;
+        display: inline-block;
+        box-shadow: 0px 0px 5px white; 
+        transition: all 0.3s ease-in-out;
+      }
+      .resume-type-slide:hover
+      {
+        transform: translateY(-6px);
+        box-shadow: 4px 4px 10px black;
+      }
+      .resume-type-slide:hover .resumebtn
+      {
+        visibility: visible;
+        
+      }
+      .resumebtn
+      {
+        position: relative;
+        top: -80px;
+        left: 45px;
+        visibility: hidden;
+      }
+
+      /* contact form  */
+       .box
+            {
+                width: 90%;
+                border-radius: 10px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-direction: row;
+                animation: ankul1 linear;
+                animation-timeline: view();
+                animation-range: entry 0% cover 45%;
+            }
+            .inbox1
+            {
+                width: 50%;
+            }
+            .inbox1 video
+            {
+                height: 100%;
+                width: 90%;
+                border-radius: 10px;
+            }
+            .inbox2
+            {
+                width: 50%;
+                border-radius: 2px;
+            }
+            
+            .inbox2 label
+            {
+                color: rgb(0, 0, 0);
+            }
+            
+            
+            .heading
+            {
+                /* text-decoration: underline; */
+                font-weight: bold;
+                text-decoration-color: rgb(92, 92, 211);
+            }
+            
+            @media(max-width:768px)
+            {
+                .box
+                {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    flex-direction: column;
+                    margin-bottom: 10px;
+                    margin-top: 0px;
+                }
+                .inbox1
+                {
+                    margin: 30px 0px;
+                }
+                .inbox2
+                {
+                    width: 100%;
+                }
+            }
+            .admin
+            {
+                position: absolute;
+                bottom: 10px;
+                left: 5px;
+            }
+
+            /* services */
+
+            .services-box
+            {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-wrap: wrap;
+                column-gap: 80px;
+                row-gap: 50px;
+            }
+            .services
+            {
+                width: 300px;
+                height: 400px;
+                background: white;
+                border-radius: 5px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                transition: all 0.3s ease-in-out;
+                animation: ankul linear;
+                animation-timeline: view();
+                animation-range: entry 0% cover 45%;
+            }
+            .services:hover
+            {
+                transform: translateY(-5px);
+                box-shadow: 5px 5px 10px black;
+            }
+            @keyframes ankul{
+                from{
+                    opacity: 0;
+                    transform: translateX(-100px);
+                }
+                to{
+                    opacity: 1;
+                    transform: translateX(0px);
+                }
+            }
+            .service-text
+            {
+                text-align: justify;
+                margin-top: 10px;
+            }
+            .bcgrow1
+            {
+                background-color: rgb(197, 244, 221);
+            }
+            .bcgrow1 h1
+            {
+                color: rgb(0, 176, 91);
+            }
+
+
+
+        #preloader
+        {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgb(221, 220, 220);
+            display: flex;
+            color: green;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            /* animation:  spin 1s linear infinite ; */
+        }
+         .loader{
+            height: 90px;
+            width: 90px;
+            border-radius: 50%;
+            border: 10px dotted gray ;
+            border-top-color: red ;
+            animation:  spin 3s linear infinite ;
+            margin: 200px auto;
+        }
+        #main-content
+        {
+            display: none;
+            text-align: center;
+            padding: 70px;
+        }
+        @keyframes spin{
+            form{
+                transform: rotate(0deg);
+            }
+            to{
+                transform: rotate(360deg);
+            }
+        }
+
+        @keyframes opacity{
+            form{
+                opacity: 1;
+            }
+            to{
+               opacity: 0;
+            }
+        }
+
+
+.home{
+    animation: template 0.25s linear;
+}
+.resume-template{
+    animation: template 0.2s linear;
+}
+
+.resume-exam{
+   animation: template 0.15s linear;
+}
+
+.service{
+     animation: service 0.1s linear;
+}
+
+.contact{
+    animation: contact 0.15s linear;
+}
+
+.signup{
+    animation: contact 0.2s linear;
+}
+
+.login{
+    animation: contact 0.25s linear;
+}
+.web-logo{
+    animation: template 0.29s linear;
+}
+.pro-photo{
+    animation: contact 0.29s linear;
+}
+
+@keyframes template{
+    from{
+        opacity: 0;
+        transform: translateX(-1000px);
+    }
+     to{
+        opacity: 1;
+        transform: translateX(0px);
+    }
+}
+@keyframes service{
+    from{
+        opacity: 0;
+        transform: translateY(-500px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+@keyframes contact{
+    from{
+        opacity: 0;
+        transform: translateX(1000px);
+    }
+     to{
+        opacity: 1;
+        transform: translateX(0px);
+    }
+}
